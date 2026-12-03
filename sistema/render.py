@@ -33,7 +33,7 @@ CREME = (245, 240, 229)
 TEXTO = (58, 66, 58)
 BRANCO = (255, 255, 255)
 
-WHATSAPP = "(55) 99723-8982"
+WHATSAPP = "(55) 99723-8988"
 SITE = "santarute.com"
 ASSINATURA = "Tradição que inspira confiança."
 FAIXA = 112  # altura da faixa verde do rodapé

@@ -15,7 +15,7 @@ Serviços: licenciamento ambiental (aviário, suínos, bovinos, agroindústria, 
 regularização, defesa de autos de infração, PRAD rural e urbano, outorga de água subterrânea (poço) no SIOUT RS,
 manejo florestal, supressão e reposição, georreferenciamento e estudos geológicos para loteamento.
 
-Contato que vai nos posts: WhatsApp **(55) 99723-8982** e **santarute.com**.
+Contato que vai nos posts: WhatsApp **(55) 99723-8988** e **santarute.com**.
 Assinatura da marca: "Tradição que inspira confiança."
 
 ## Público e tom
@@ -58,7 +58,7 @@ Dê preferência ao que está acontecendo agora na região (safra, prazo que ven
 - Sem imagem gerada por IA. Artes com tipografia e cores da marca (modelo em `sistema/render.py`),
   com ou sem foto real de fundo.
 - Legenda: 600 a 1.200 caracteres, parágrafos curtos, primeira linha = gancho, termina com
-  "Chame no WhatsApp (55) 99723-8982" + 4 a 6 hashtags (2 de nicho, 1 ou 2 da região, ex.: #trespassos #noroestegaucho).
+  "Chame no WhatsApp (55) 99723-8988" + 4 a 6 hashtags (2 de nicho, 1 ou 2 da região, ex.: #trespassos #noroestegaucho).
 
 ## Identidade visual (já está no modelo; não mudar sem o Alexandre pedir)
 
