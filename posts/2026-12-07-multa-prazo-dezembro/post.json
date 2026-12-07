@@ -1,0 +1,67 @@
+{
+  "pilar": "Multas e autos de infração",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Multas e autos de infração",
+      "titulo": "Multa ambiental em dezembro? O prazo não para.",
+      "destaque": [
+        "prazo",
+        "não",
+        "para."
+      ],
+      "sub": "Natal e Ano Novo não seguram o prazo do auto de infração. Veja o que fazer."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "20 dias para se defender",
+      "destaque": [
+        "20",
+        "dias"
+      ],
+      "texto": "Na multa do Estado (Fepam ou Sema), você tem 20 dias para apresentar defesa, contados de quando recebeu o auto. Passou disso, essa chance se perde.",
+      "fonte": "Decreto estadual 55.374/2020, art. 126"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Feriado não pausa o prazo",
+      "destaque": [
+        "não"
+      ],
+      "texto": "Os dias contam direto: Natal, Ano Novo e fim de semana entram na conta. Só se o último dia cair em feriado é que o prazo passa para o próximo dia útil.",
+      "fonte": "Decreto estadual 55.374/2020, art. 134"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Pagar metade tem prazo",
+      "destaque": [
+        "metade"
+      ],
+      "texto": "Dá para pagar só 50% da multa, mas em até 10 dias úteis e assinando a desistência da defesa. E pagar não tira a obrigação de recuperar a área.",
+      "fonte": "Decreto 55.374/2020, art. 126; IN Sema 02/2025"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Antes de decidir, leia o auto",
+      "destaque": [
+        "leia",
+        "o",
+        "auto"
+      ],
+      "texto": "Pagar com desconto, se defender ou pedir para converter a multa em serviço ambiental: cada caso pede um caminho. A gente lê o auto, confere os prazos e mostra as opções."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Recebeu multa ambiental?",
+      "texto": "Mande a foto do auto no WhatsApp. A gente confere o prazo e mostra o caminho.",
+      "botao": "Chame no WhatsApp",
+      "destaque": []
+    }
+  ],
+  "legenda": "Multa ambiental em dezembro? O prazo não para.\n\nRecebeu auto de infração da Fepam ou da Sema? Você tem 20 dias para apresentar defesa, contados de quando recebeu o auto. E esses dias correm direto: Natal, Ano Novo e fim de semana entram na conta. Só se o último dia cair em feriado é que o prazo passa para o próximo dia útil.\n\nTem também o desconto de 50% na multa. Mas ele vale só para quem paga em até 10 dias úteis e assina a desistência da defesa. Depois disso, não dá mais para discutir a multa. E pagar não tira a obrigação de recuperar a área.\n\nEm alguns casos, ainda dá para pedir a conversão da multa em serviço ambiental, dentro do prazo da defesa.\n\nPagar, se defender ou converter: cada auto pede uma decisão diferente. E deixar o papel na gaveta até janeiro pode sair caro.\n\nA gente lê o seu auto, confere os prazos e explica as opções com clareza.\n\nChame no WhatsApp (55) 99723-8988\n\n#multaambiental #autodeinfracao #produtorrural #direitoambiental #trespassos #noroestegaucho"
+}
