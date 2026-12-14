@@ -1,0 +1,75 @@
+{
+  "pilar": "Recuperação de área",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Recuperação de área",
+      "titulo": "Lavoura até a beira do rio? Tem saída.",
+      "destaque": [
+        "Tem",
+        "saída."
+      ],
+      "sub": "O RS criou um programa para acertar APP e Reserva Legal sem mato. Veja como funciona."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "O Estado abriu um caminho",
+      "destaque": [
+        "caminho"
+      ],
+      "texto": "Em maio de 2026, o RS criou o PRA, o Programa de Regularização Ambiental. É o caminho para quem tem beira de rio (APP) ou Reserva Legal sem mato acertar a situação.",
+      "fonte": "Decreto estadual 58.804/2026"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "1 ano depois do aviso",
+      "destaque": [
+        "1",
+        "ano"
+      ],
+      "texto": "A Sema analisa o seu CAR. Se encontrar área para recuperar, manda uma notificação. A partir dela, você tem 1 ano para pedir a entrada no programa.",
+      "fonte": "Decreto estadual 58.804/2026, art. 4º"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Multa antiga fica suspensa",
+      "destaque": [
+        "suspensa"
+      ],
+      "texto": "Mato tirado antes de 22/07/2008: quem entra no programa não pode ser multado por isso. Com o termo assinado e cumprido, as punições ficam suspensas. Depois dessa data, não vale.",
+      "fonte": "Decreto estadual 58.804/2026, arts. 11 e 12"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Até 12 anos para recuperar",
+      "destaque": [
+        "12",
+        "anos"
+      ],
+      "texto": "Assinado o termo, são até 12 anos para recuperar a beira de rio e até 20 anos para a Reserva Legal no próprio imóvel, fazendo pelo menos 1/10 da área a cada 2 anos.",
+      "fonte": "Decreto estadual 58.804/2026, arts. 17 e 23"
+    },
+    {
+      "tipo": "texto",
+      "num": 5,
+      "titulo": "Comece pelo seu CAR",
+      "destaque": [
+        "CAR"
+      ],
+      "texto": "Para entrar no programa, precisa de um projeto de recuperação da área. A gente confere o que o seu CAR mostra, mede o que falta recuperar e monta o plano da sua terra."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Tem área para recuperar?",
+      "texto": "Mande seu CAR no WhatsApp. A gente confere e mostra o caminho.",
+      "botao": "Chame no WhatsApp",
+      "destaque": []
+    }
+  ],
+  "legenda": "Lavoura até a beira do rio? Tem saída.\n\nMuita propriedade aqui da região tem beira de rio (APP) ou Reserva Legal sem mato, aberta há muitos anos. Em maio de 2026, o Rio Grande do Sul criou o PRA, o Programa de Regularização Ambiental, que dá um caminho para acertar isso com prazo.\n\nFunciona assim: a Sema analisa o seu CAR. Se encontrar área para recuperar, manda uma notificação. A partir dela, você tem 1 ano para pedir a entrada no programa.\n\nPara mato tirado antes de 22 de julho de 2008, quem entra no programa não pode ser multado por isso. Com o termo de compromisso assinado e cumprido, as punições ficam suspensas. O que foi feito depois dessa data continua sujeito a multa.\n\nDepois do termo, são até 12 anos para recuperar a beira de rio e até 20 anos para a Reserva Legal no próprio imóvel.\n\nO primeiro passo é saber o que o seu CAR mostra. A gente confere, mede o que precisa recuperar e monta o projeto.\n\nChame no WhatsApp (55) 99723-8988\n\n#CAR #regularizacaoambiental #produtorrural #recuperacaoambiental #trespassos #noroestegaucho"
+}
