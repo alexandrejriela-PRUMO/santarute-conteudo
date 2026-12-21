@@ -1,0 +1,72 @@
+{
+  "pilar": "Loteamento e obra",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Loteamento e obra",
+      "titulo": "Vai lotear a terra perto da cidade?",
+      "destaque": [
+        "lotear"
+      ],
+      "sub": "Antes de vender o primeiro lote, o terreno passa por umas provas. Veja quais."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "Tem que ser área urbana",
+      "destaque": [
+        "urbana"
+      ],
+      "texto": "Só pode lotear em área que o plano diretor ou uma lei da prefeitura marca como urbana ou de expansão urbana. Se a sua terra ainda é rural no mapa, comece pela prefeitura.",
+      "fonte": "Lei federal 6.766/1979, art. 3º"
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "O terreno tem que aguentar",
+      "destaque": [
+        "aguentar"
+      ],
+      "texto": "A lei proíbe lotear terreno que alaga sem resolver a saída da água, morro com 30% de inclinação ou mais sem as exigências da prefeitura e chão onde a geologia não aconselha construir.",
+      "fonte": "Lei federal 6.766/1979, art. 3º, parágrafo único"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "Área de risco pesa mais",
+      "destaque": [
+        "risco"
+      ],
+      "texto": "Na cidade com área de deslizamento ou enchente no cadastro nacional, a prefeitura só aprova se o projeto seguir a carta geotécnica, o mapa do solo. Área marcada como não edificável não sai.",
+      "fonte": "Lei federal 6.766/1979, art. 12, §§ 2º e 3º"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Vender sem registro é crime",
+      "destaque": [
+        "crime"
+      ],
+      "texto": "Aprovado o loteamento, são 180 dias para registrar no Registro de Imóveis. Vender ou reservar lote antes do registro é crime, com pena de 1 a 5 anos de prisão e multa.",
+      "fonte": "Lei federal 6.766/1979, arts. 18 e 50"
+    },
+    {
+      "tipo": "texto",
+      "num": 5,
+      "titulo": "Comece pelo estudo do solo",
+      "destaque": [
+        "estudo"
+      ],
+      "texto": "A gente faz o estudo geológico, o levantamento da área e a licença ambiental do loteamento. Você chega na prefeitura conhecendo o seu terreno, sem surpresa no meio da obra."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Vai lotear em 2027?",
+      "texto": "Mande a localização da área no WhatsApp. A gente olha e diz por onde começar.",
+      "botao": "Chame no WhatsApp",
+      "destaque": []
+    }
+  ],
+  "legenda": "Vai lotear a terra perto da cidade?\n\nAqui no Noroeste muita cidade cresceu até encostar na lavoura. Quem tem terra nessa beirada pensa em lotear. Mas antes de vender o primeiro lote, o terreno precisa passar por umas provas da lei do loteamento (Lei federal 6.766/1979).\n\n1. Só pode lotear em área que a prefeitura marca como urbana ou de expansão urbana.\n\n2. Não pode lotear terreno que alaga sem resolver a saída da água, morro com 30% de inclinação ou mais sem as exigências da prefeitura, nem chão onde a geologia não aconselha construir.\n\n3. Em cidade com área de risco de deslizamento ou enchente no cadastro nacional, o projeto tem que seguir a carta geotécnica. Área não edificável não é aprovada.\n\n4. Depois de aprovado, são 180 dias para registrar. Vender ou reservar lote antes do registro é crime.\n\nPor isso o estudo do terreno vem antes do desenho dos lotes. A gente faz o estudo geológico, o levantamento e a licença ambiental, e você chega na prefeitura sabendo o que tem nas mãos.\n\nChame no WhatsApp (55) 99723-8988\n\n#loteamento #estudogeologico #parcelamentodosolo #trespassos #noroestegaucho"
+}
