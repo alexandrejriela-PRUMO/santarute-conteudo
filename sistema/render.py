@@ -271,9 +271,9 @@ def slide_unico(s, n, total):
     im = papel(); marca_dagua(im); por_logo(im, alvo_h=s.get("logo_h")); d = ImageDraw.Draw(im)
     tam = 100
     if s.get("foto"):
-        foto_moldura(im, s["foto"], (70, 230, W - 70, 760))
+        foto_moldura(im, s["foto"], (70, 285, W - 70, 705))  # abaixo da logo de 185 px
         d = ImageDraw.Draw(im)
-        y0, tam = 810, 80
+        y0, tam = 750, 80
     else:
         h = (70 if s.get("selo") else 0) + altura_titulo(d, s["titulo"], tam, 940) + 40
         if s.get("sub"):
