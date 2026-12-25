@@ -128,31 +128,33 @@ def proposta_sol():
     d = ImageDraw.Draw(im)
     d.text((70, 78), "Feliz", font=f1, fill=(255, 250, 238))
     d.text((70, 198), "Natal", font=f1, fill=r.OURO_CLARO)
-    # cartão creme embaixo com a mensagem e a logo
-    card_h = 330
+    # cartão creme, centrado e institucional
+    card_h = 372
     y0 = H - card_h - 50
     card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dc = ImageDraw.Draw(card)
     dc.rounded_rectangle([50 + 4, y0 + 12, W - 50 + 4, H - 50 + 12], radius=36, fill=(40, 30, 10, 80))
-    card = card.filter(ImageFilter.GaussianBlur(14))
-    im.alpha_composite(card)
+    im.alpha_composite(card.filter(ImageFilter.GaussianBlur(14)))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([50, y0, W - 50, H - 50], radius=36, fill=r.CREME + (245,))
+    d.rounded_rectangle([50, y0, W - 50, H - 50], radius=36, fill=r.CREME + (248,))
     d.rounded_rectangle([50, y0, W - 50, y0 + 10], radius=5, fill=r.OURO)
-    lg = r.logo("cor", 150)
-    im.alpha_composite(lg, (96, y0 + (card_h - 150) // 2))
+    # filete dourado fino por dentro (moldura de convite)
+    d.rounded_rectangle([72, y0 + 30, W - 72, H - 72], radius=24, outline=r.OURO_CLARO, width=2)
+    fv = r.font(r.SERIF_I, 42)
+    centro(d, y0 + 52, "Que a estrela de Natal clareie o pago,", fv, r.VERDE_ESC)
+    centro(d, y0 + 104, "traga paz à querência e fartura ao galpão.", fv, r.VERDE_ESC)
+    # ornamento: linha, losango, linha
+    cy = y0 + 180
+    d.line([(W / 2 - 130, cy), (W / 2 - 18, cy)], fill=r.OURO, width=2)
+    d.line([(W / 2 + 18, cy), (W / 2 + 130, cy)], fill=r.OURO, width=2)
+    d.polygon([(W / 2, cy - 9), (W / 2 + 9, cy), (W / 2, cy + 9), (W / 2 - 9, cy)], fill=r.OURO)
+    lg = r.logo("cor", 100)
+    im.alpha_composite(lg, (int((W - lg.width) / 2), y0 + 200))
     d = ImageDraw.Draw(im)
-    tx = 96 + lg.width + 50
-    d.line([(tx - 26, y0 + 70), (tx - 26, y0 + card_h - 70)], fill=r.OURO, width=3)
-    fT = r.font(r.SERIF_B, 46)
-    d.text((tx, y0 + 62), "A estrela deste Natal", font=fT, fill=r.VERDE_ESC)
-    d.text((tx, y0 + 118), "nasceu no campo.", font=r.font(r.SERIF_BI, 46), fill=r.VERDE)
-    fs = r.font(r.SANS_R, 30)
-    d.text((tx, y0 + 196), "Obrigado pela confiança em 2026.", font=fs, fill=r.TEXTO)
-    d.text((tx, y0 + 238), "Fernanda e Alexandre", font=r.font(r.SANS_M, 30), fill=r.MARROM)
+    centro(d, y0 + 306, "Tradição que inspira confiança.", r.font(r.SERIF_I, 28), r.MARROM)
     return im
 
 
-for nome, fn in [("A_arvore", proposta_arvore), ("B_sol", proposta_sol)]:
+for nome, fn in [("B_sol", proposta_sol)]:
     fn().convert("RGB").save(f"{OUT}/natal_{nome}.jpg", quality=93)
     print(nome)
