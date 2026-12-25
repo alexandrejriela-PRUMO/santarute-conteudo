@@ -129,7 +129,7 @@ def proposta_sol():
     d.text((70, 78), "Feliz", font=f1, fill=(255, 250, 238))
     d.text((70, 198), "Natal", font=f1, fill=r.OURO_CLARO)
     # cartão creme, centrado e institucional
-    card_h = 372
+    card_h = 400
     y0 = H - card_h - 50
     card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dc = ImageDraw.Draw(card)
@@ -140,18 +140,18 @@ def proposta_sol():
     d.rounded_rectangle([50, y0, W - 50, y0 + 10], radius=5, fill=r.OURO)
     # filete dourado fino por dentro (moldura de convite)
     d.rounded_rectangle([72, y0 + 30, W - 72, H - 72], radius=24, outline=r.OURO_CLARO, width=2)
-    fv = r.font(r.SERIF_I, 42)
-    centro(d, y0 + 52, "Que a estrela de Natal clareie o pago,", fv, r.VERDE_ESC)
-    centro(d, y0 + 104, "traga paz à querência e fartura ao galpão.", fv, r.VERDE_ESC)
+    fv = r.font(r.SERIF_I, 38)
+    centro(d, y0 + 46, "Que a estrela de Natal clareie o pago,", fv, r.VERDE_ESC)
+    centro(d, y0 + 92, "traga paz à querência e fartura em nossas vidas.", fv, r.VERDE_ESC)
     # ornamento: linha, losango, linha
-    cy = y0 + 180
+    cy = y0 + 152
     d.line([(W / 2 - 130, cy), (W / 2 - 18, cy)], fill=r.OURO, width=2)
     d.line([(W / 2 + 18, cy), (W / 2 + 130, cy)], fill=r.OURO, width=2)
     d.polygon([(W / 2, cy - 9), (W / 2 + 9, cy), (W / 2, cy + 9), (W / 2 - 9, cy)], fill=r.OURO)
-    lg = r.logo("cor", 100)
-    im.alpha_composite(lg, (int((W - lg.width) / 2), y0 + 200))
+    lg = r.logo("cor", 142)
+    im.alpha_composite(lg, (int((W - lg.width) / 2), y0 + 176))
     d = ImageDraw.Draw(im)
-    centro(d, y0 + 306, "Tradição que inspira confiança.", r.font(r.SERIF_I, 28), r.MARROM)
+    centro(d, y0 + 332, "Tradição que inspira confiança.", r.font(r.SERIF_I, 28), r.MARROM)
     return im
 
 
