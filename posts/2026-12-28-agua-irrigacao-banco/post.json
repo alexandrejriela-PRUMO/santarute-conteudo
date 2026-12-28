@@ -1,0 +1,72 @@
+{
+  "pilar": "Água e outorga",
+  "formato": "carrossel",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Água e outorga",
+      "titulo": "O banco pediu o papel da água?",
+      "destaque": [
+        "água"
+      ],
+      "sub": "Nesta safra, o Estado abriu uma regra provisória para quem irriga ou dá água ao gado. Mas só vale para quem já fez o pedido."
+    },
+    {
+      "tipo": "texto",
+      "num": 1,
+      "titulo": "Sem outorga, o crédito trava",
+      "destaque": [
+        "trava"
+      ],
+      "texto": "Para financiar, receber subsídio ou tirar licença ambiental, o uso da água tem que estar em dia. O papel é a outorga: a autorização do Estado para tirar água do poço, do açude ou do rio."
+    },
+    {
+      "tipo": "texto",
+      "num": 2,
+      "titulo": "Nesta safra, o pedido já vale",
+      "destaque": [
+        "pedido"
+      ],
+      "texto": "Quem já pediu a outorga ou a dispensa no SIOUT RS, o sistema da água do Estado, fica em dia de forma provisória para financiamento, subsídio e licença. Vale para irrigação e água do gado.",
+      "fonte": "Instrução Normativa Sema 04/2026"
+    },
+    {
+      "tipo": "texto",
+      "num": 3,
+      "titulo": "É só para a safra 2026/2027",
+      "destaque": [
+        "safra"
+      ],
+      "texto": "É uma regra de exceção, só para esta safra. O pedido tem que andar até sair a outorga de verdade. E tem casos fora da regra, como furar poço novo, que pede autorização antes.",
+      "fonte": "Instrução Normativa Sema 04/2026"
+    },
+    {
+      "tipo": "texto",
+      "num": 4,
+      "titulo": "Quem não pediu fica de fora",
+      "destaque": [
+        "fora"
+      ],
+      "texto": "Se o poço, o açude ou a bomba no rio nunca entraram no sistema, a regra não ajuda. Você fica sem papel na hora do crédito e corre risco de multa por usar água sem a autorização do Estado."
+    },
+    {
+      "tipo": "texto",
+      "num": 5,
+      "titulo": "A gente faz o pedido por você",
+      "destaque": [
+        "pedido"
+      ],
+      "texto": "A gente cadastra o seu uso da água no SIOUT, faz o pedido de outorga ou de dispensa e acompanha até o fim. Você chega no banco com o papel certo na mão."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Vai irrigar nesta safra?",
+      "texto": "Diga no WhatsApp de onde vem a sua água: poço, açude ou rio. A gente diz o que falta.",
+      "botao": "Chame no WhatsApp",
+      "destaque": [
+        "irrigar"
+      ]
+    }
+  ],
+  "legenda": "O banco pediu o papel da água?\n\nVerão chegando, lavoura plantada e muita gente correndo atrás de financiamento para irrigação, poço ou bebedouro do gado. Aí o banco pede a outorga, a autorização do Estado para usar a água.\n\nPara esta safra, a Sema abriu uma regra provisória (Instrução Normativa Sema 04/2026):\n\n1. Quem já pediu a outorga ou a dispensa no SIOUT RS fica em dia, de forma provisória, para financiamento, subsídio e licença ambiental.\n\n2. Vale para irrigação e para água do gado.\n\n3. É só para a safra 2026/2027. O pedido tem que seguir até sair a outorga de verdade.\n\n4. Tem casos fora da regra, como furar poço novo, que precisa de autorização antes.\n\nQuem nunca cadastrou o poço, o açude ou a captação no rio não entra nessa. Fica sem papel na hora do crédito e com risco de multa.\n\nA gente faz o cadastro, o pedido e acompanha até o fim. Você chega no banco com o papel certo.\n\nChame no WhatsApp (55) 99723-8988\n\n#outorgadeagua #irrigacao #siout #trespassos #noroestegaucho"
+}
