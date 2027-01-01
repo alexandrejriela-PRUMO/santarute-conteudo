@@ -1,0 +1,15 @@
+{
+  "pilar": "Bastidores e casos",
+  "formato": "imagem",
+  "slides": [
+    {
+      "tipo": "unico",
+      "selo": "Feliz 2027",
+      "titulo": "Feliz 2027",
+      "sub": "Surpresa boa, só a chuva. O resto, a gente deixa em dia. Tradição que inspira confiança.",
+      "foto": "foto_enviada.webp (enviada pelo Alexandre em 31/12)"
+    }
+  ],
+  "legenda": "Em 2027, surpresa boa só a chuva.\n\nQuem vive da terra sabe: ano bom é ano sem susto. Chuva na hora certa, lavoura bonita, colheita farta e a família reunida no fim do dia.\n\nSusto com papel ninguém quer. Licença vencida, CAR com pendência, poço sem cadastro, notificação chegando sem avisar. Isso a gente resolve junto, com calma e antes de virar problema.\n\nEm 2026, a Santa Rute andou lado a lado com produtores, famílias e empresas do Noroeste gaúcho. Obrigado pela confiança de cada um que abriu a porteira para o nosso trabalho.\n\nPara 2027, o nosso desejo é simples: que a única surpresa no seu campo seja a chuva. O resto, a gente deixa em dia com você.\n\nFeliz Ano Novo!\n\nSanta Rute Engenharia Rural\nTradição que inspira confiança.\n\nChame no WhatsApp (55) 99723-8988\n\n#felizanonovo #produtorrural #agro #riograndedosul #trespassos #noroestegaucho",
+  "arte": "personalizada: slide_01.jpg = ano_novo_A_foto.jpg, feito com arte_ano_novo.py (reserva sem foto: ano_novo_B_sem_foto.jpg), não com sistema/render.py"
+}
